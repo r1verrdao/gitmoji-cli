@@ -1,0 +1,76 @@
+# ==================
+# Go binary outputs
+# ==================
+# Compiled binary (same name as project)
+gitmoji
+gitmoji-cli
+
+# Build output directories
+bin/
+dist/
+out/
+
+# Go build cache
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary & coverage
+*.test
+*.out
+coverage.html
+coverage.txt
+
+# ==================
+# Go modules
+# ==================
+# Vendor directory (nếu dùng go mod vendor)
+vendor/
+
+# ==================
+# macOS
+# ==================
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+
+# ==================
+# IDE / Editor
+# ==================
+# VSCode
+.vscode/
+*.code-workspace
+
+# JetBrains (GoLand)
+.idea/
+*.iml
+
+# Vim / Neovim
+*.swp
+*.swo
+*~
+.netrwhist
+
+# Zed
+.zed/
+
+# ==================
+# Env & secrets
+# ==================
+.env
+.env.local
+*.pem
+*.key
+
+# ==================
+# Logs & temp
+# ==================
+*.log
+tmp/
+temp/
